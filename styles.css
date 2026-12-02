@@ -66,6 +66,7 @@
 .owner-card:before{background:linear-gradient(110deg,transparent 25%,rgba(240,212,132,.14) 50%,transparent 75%);content:"";inset:0;pointer-events:none;position:absolute;transform:translateX(-120%);transition:transform .7s cubic-bezier(.22,.8,.25,1);z-index:3}
 .owner-card:hover:before{transform:translateX(120%)}
 .owner-photo img,.owner-monogram{transition:transform .5s cubic-bezier(.22,.8,.25,1),border-color .35s ease}
+.owner-photo img{object-position:center 14%}
 .owner-card:hover .owner-photo img{transform:scale(1.06)}
 .owner-card:hover .owner-monogram{border-color:var(--gold);box-shadow:0 0 28px rgba(219,185,77,.28);transform:translate(-50%,-50%) scale(1.07)}
 .owner-line{transition:width .4s cubic-bezier(.22,.8,.25,1)}
@@ -478,6 +479,9 @@ html{scrollbar-gutter:stable}
 
 .owners-glow,.atlas-glow,.cta-glow{animation:ambient-drift 9s ease-in-out infinite alternate}
 @keyframes ambient-drift{0%{transform:translate(0,0) scale(1)}100%{transform:translate(18px,-16px) scale(1.08)}}
+
+.projects-reference .project-image-dwarka{background-image:url("assets/image copy 3.png")}
+.projects-reference .project-image-memar{background-image:url("assets/image copy 2.png")}
 
 @media(hover:none),(prefers-reduced-motion:reduce){
   .reveal{opacity:1;transform:none;transition:none}
