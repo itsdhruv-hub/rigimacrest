@@ -98,9 +98,9 @@
     // 4. Critical visual background assets used above/near fold
     const bgAssets = [
       'assets/logo.png',
-      'assets/land .png',
+      'assets/service-realestate.png',
       'assets/homer.png',
-      'assets/image copy.png'
+      'assets/service-construction.png'
     ];
     bgAssets.forEach((src) => {
       trackPromise(
